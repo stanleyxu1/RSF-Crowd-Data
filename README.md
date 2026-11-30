@@ -1,12 +1,12 @@
 <!-- GYM_PREDICTION -->
 **Gym Crowdedness Predictor**
 
-**15min ahead** (00:14): Gym closed
+**15min ahead** (07:22): 18.5%
 
-**30min ahead** (00:29): Gym closed
+**30min ahead** (07:37): 19.5%
 
-**45min ahead** (00:44): Gym closed
+**45min ahead** (07:52): 21.1%
 
-*Last updated: 2026-11-29 23:59:52 PST*
+*Last updated: 2026-11-30 07:07:37 PST*
 
 ![Gym Crowd Graph](crowd_graph.png)

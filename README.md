@@ -1,12 +1,12 @@
 <!-- GYM_PREDICTION -->
 **Gym Crowdedness Predictor**
 
-**15min ahead** (19:34): 1.3%
+**15min ahead** (19:39): 1.2%
 
-**30min ahead** (19:49): 2.3%
+**30min ahead** (19:54): 2.6%
 
-**45min ahead** (20:04): 3.5%
+**45min ahead** (20:09): 3.5%
 
-*Last updated: 2026-12-24 19:19:44 PST*
+*Last updated: 2026-12-24 19:24:46 PST*
 
 ![Gym Crowd Graph](crowd_graph.png)
